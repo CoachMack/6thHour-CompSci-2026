@@ -39,7 +39,7 @@ while i <= 100:
     i += i
 
 #11. Create a list containing the names of five other students in the classroom.
-class_list = ["Cruzzzzz", "Jake", "Echo", "Adrian", "Gavin"]
+class_list = ["Steve", "Mike", "Billy", "Connor", "Ricky"]
 #12. Create a for loop that individually prints out the names of each student in the list.
 for j in class_list:
     print(j)
